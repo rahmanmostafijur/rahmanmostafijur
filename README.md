@@ -215,7 +215,7 @@ Final-year IoT + ML project. An Arduino node with MQ-2, MQ-135 and LM35 sensors 
 
 ## 🤝 Let's Connect
 
-Open to **frontend, backend and full-stack roles** (remote or on-site in Dhaka), plus selective contract work on Python APIs and React front ends. Always happy to talk about API design, Postgres, or getting things to production.
+Open to **frontend, backend and full-stack roles** (remote or on-site in Dhaka), plus selective contract work on Python APIs and React front ends. Always happy to talk about API design, Postgres, or getting things to production. Lets make it for the world 💪🏻.
 
 <p align="center">
 <a href="mailto:mostafijrahman.swe@gmail.com">
