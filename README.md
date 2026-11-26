@@ -135,7 +135,7 @@ Bangla-first digital library and ebook platform with an SSC/HSC question bank fo
 
 ### 📦 [Solmira](https://github.com/rahmanmostafijur/solmira)
 
-Multi-tenant order, inventory and fulfillment platform for B2B distribution: suppliers, catalog, multi-warehouse stock, purchase and customer orders, reservations and shipments. Next.js 16 front end over NestJS services, designed for correctness under concurrency and strict tenant isolation, with an audit trail throughout.
+Multi-tenant webhook delivery platform for SaaS companies. A tenant sends events through an API and Solmira delivers each one as a signed HTTP webhook to every subscribed endpoint, retries failures with exponential backoff, keeps one slow endpoint from affecting the others and guards against SSRF. Next.js 16 console over NestJS services, PostgreSQL with row-level security, RabbitMQ and a transactional outbox. *In progress:* replay and automatic disabling of failing endpoints.
 
 <p>
 <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js"/>
