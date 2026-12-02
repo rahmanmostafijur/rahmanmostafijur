@@ -187,6 +187,26 @@ Multi-user task app. FastAPI + PostgreSQL API with JWT auth and refresh-token ro
 <a href="https://github.com/rahmanmostafijur/taskmanager"><img src="https://img.shields.io/badge/Source-181717?style=for-the-badge&logo=github&logoColor=white" alt="Source"/></a>
 </p>
 
+### 🎬 [LiveSub](https://github.com/rahmanmostafijur/LiveSub)
+
+Live subtitles for anything playing on a Windows PC. It captures system audio, transcribes it on the CPU with faster-whisper and shows the text in a click-through overlay on top of any player. Includes an offline .srt generator for saved videos.
+
+<p>
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/faster--whisper-FF6F00?style=flat-square" alt="faster-whisper"/>
+<img src="https://img.shields.io/badge/Windows-0078D6?style=flat-square&logo=windows&logoColor=white" alt="Windows"/>
+</p>
+
+### ⬇️ [নামাও (namao-downloader)](https://github.com/rahmanmostafijur/namao-downloader)
+
+Personal video downloader for YouTube, Facebook, TikTok, X and Instagram. A FastAPI + yt-dlp backend behind a browser UI, packaged as a single Windows .exe and an Android build.
+
+<p>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI"/>
+<img src="https://img.shields.io/badge/yt--dlp-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="yt-dlp"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
+</p>
+
 ### 🌫️ [Air Pollution Monitoring and Forecasting](https://github.com/rahmanmostafijur/air-pollution-monitoring)
 
 Final-year IoT + ML project. An Arduino node with MQ-2, MQ-135 and LM35 sensors streams readings to ThingSpeak, a Bootstrap dashboard shows the live channels alongside current weather, and three classifiers are trained on 4,530 labelled readings - a Keras MLP reached **0.89 accuracy** against a 0.66 majority-class baseline.
@@ -215,7 +235,7 @@ Final-year IoT + ML project. An Arduino node with MQ-2, MQ-135 and LM35 sensors 
 
 ## 🤝 Let's Connect
 
-Open to **frontend, backend and full-stack roles** (remote or on-site in Dhaka), plus selective contract work on Python APIs and React front ends. Always happy to talk about API design, Postgres, or getting things to production. Lets make it for the world 💪🏻.
+Open to **frontend, backend and full-stack roles** (remote or on-site in Dhaka), plus selective contract work on Python APIs and React front ends. Always happy to talk about API design, Postgres, or getting things to production. Let's make it for the world 💪🏻.
 
 <p align="center">
 <a href="mailto:mostafijrahman.swe@gmail.com">
